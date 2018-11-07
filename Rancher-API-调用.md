@@ -17,3 +17,10 @@ https://rancher.com/docs/rancher/v1.6/en/api/v2-beta/
 查看某应用下的某一服务：http://127.0.0.1:80/v1/projects/{PROJECT_ID}/services/{stack_id}
 
 查看容器：http://127.0.0.1:80/v1/projects/{PROJECT_ID}/containers
+
+# 系统升级：
+
+## 首先进行更新操作：
+import requests,json
+url = 'http://127.0.0.1:80/v1/projects/{PROJECT_ID}/services/{service_id}/?action=update'
+r = requests.get(url,auth=('key','secret key'))
