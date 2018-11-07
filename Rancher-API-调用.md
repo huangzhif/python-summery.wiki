@@ -18,9 +18,27 @@ https://rancher.com/docs/rancher/v1.6/en/api/v2-beta/
 
 查看容器：http://127.0.0.1:80/v1/projects/{PROJECT_ID}/containers
 
-# 系统升级：
 
-## 首先进行更新操作：
+# 服务升级：
+
+### 第一步、首先进行升级操作：
+
 import requests,json
+
 url = 'http://127.0.0.1:80/v1/projects/{PROJECT_ID}/services/{service_id}/?action=update'
+
 r = requests.get(url,auth=('key','secret key'))
+
+dt = r.json().get('launchConfig')
+
+dt['imageUuid'] = 'docker:ubuntu:14.04.3'  -- 修改镜像
+
+abc['launchConfig']=dt  -- 包装回去作为upgrade 的参数
+
+### 第二步、进行更新操作
+
+url_grade = 'http://127.0.0.1:80/v1/projects/{PROJECT_ID}/services/{service_id}/?action=upgrade'
+
+aa = requests.request(method='POST',url=url_grade,auth=('key','secret key'),json={'inServiceStrategy':abc,'toServiceStrategy':'null'})
+
+aa.json()
