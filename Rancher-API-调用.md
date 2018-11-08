@@ -42,3 +42,21 @@ url_grade = 'http://127.0.0.1:80/v1/projects/{PROJECT_ID}/services/{service_id}/
 aa = requests.request(method='POST',url=url_grade,auth=('key','secret key'),json={'inServiceStrategy':abc,'toServiceStrategy':'null'})
 
 aa.json()
+
+### 第三步、如何确认服务已升级完成
+
+state_url = state_url
+
+rr = True
+
+while rr:
+
+   # logger.info("升级中...")
+
+    service_state = requests.get(state_url,auth=('key','secret_key'))
+
+    if service_state.json().get('state') == 'upgraded':
+
+        rr = False
+        
+        logger.info('升级完成')
