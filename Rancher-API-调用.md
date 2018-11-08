@@ -51,8 +51,6 @@ rr = True
 
 while rr:
 
-   # logger.info("升级中...")
-
     service_state = requests.get(state_url,auth=('key','secret_key'))
 
     if service_state.json().get('state') == 'upgraded':
