@@ -58,3 +58,9 @@ while rr:
         rr = False
         
         logger.info('升级完成')
+
+### 查看升级时是否报错，查看日志：
+
+-- 可根据创建日期降序排列
+
+url = 'http://127.0.0.1:80/v1/projects/{}/servicelogs/?sort=created&order=desc'
