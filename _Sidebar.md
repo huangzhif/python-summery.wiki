@@ -6,14 +6,14 @@
 * [python property方法属性](https://github.com/huangzhif/python-summery/wiki/python-property%E6%96%B9%E6%B3%95%E5%B1%9E%E6%80%A7)
 * [发送多次ajax请求(可解决实时显示前端问题)](https://github.com/huangzhif/python-summery/wiki/%E5%8F%91%E9%80%81%E5%A4%9A%E6%AC%A1ajax-%E8%AF%B7%E6%B1%82)
 
-# Django Stuff
+### Django-Stuff
 * [request](https://github.com/huangzhif/python-summery/wiki/request)
 * [数据库操作](https://github.com/huangzhif/python-summery/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E6%93%8D%E4%BD%9C)
   * [数据库新增](https://github.com/huangzhif/python-summery/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E6%93%8D%E4%BD%9C#%E6%95%B0%E6%8D%AE%E5%BA%93%E6%96%B0%E5%A2%9E)
   * [数据库修改](https://github.com/huangzhif/python-summery/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E6%93%8D%E4%BD%9C#%E6%95%B0%E6%8D%AE%E5%BA%93%E4%BF%AE%E6%94%B9)
   * [数据库查询](https://github.com/huangzhif/python-summery/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E6%93%8D%E4%BD%9C#%E6%95%B0%E6%8D%AE%E5%BA%93%E6%9F%A5%E8%AF%A2)
 
-# 2018-11-17
+### 2018-11-17
 * [下划线定义](https://github.com/huangzhif/python-summery/wiki/%E4%B8%8B%E5%88%92%E7%BA%BF%E5%AE%9A%E4%B9%891)
 * [迭代器与生成器](https://github.com/huangzhif/python-summery/wiki/%E8%BF%AD%E4%BB%A3%E5%99%A8%E4%B8%8E%E7%94%9F%E6%88%90%E5%99%A8)
 * [代码标准](https://github.com/huangzhif/python-summery/wiki/%E4%BB%A3%E7%A0%81%E6%A0%87%E5%87%86)
