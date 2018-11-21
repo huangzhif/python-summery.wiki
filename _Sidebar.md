@@ -7,7 +7,7 @@
 * [发送多次ajax请求(可解决实时显示前端问题)](https://github.com/huangzhif/python-summery/wiki/%E5%8F%91%E9%80%81%E5%A4%9A%E6%AC%A1ajax-%E8%AF%B7%E6%B1%82)
 
 # Django Stuff
-* [request]()
+* [request](https://github.com/huangzhif/python-summery/wiki/request)
 * [数据库操作]()
   * [数据库新增]()
   * [数据库删除]()
