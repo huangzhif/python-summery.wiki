@@ -11,7 +11,7 @@
 * [数据库操作](https://github.com/huangzhif/python-summery/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E6%93%8D%E4%BD%9C)
   * [数据库新增](https://github.com/huangzhif/python-summery/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E6%93%8D%E4%BD%9C/_edit#%E6%95%B0%E6%8D%AE%E5%BA%93%E6%96%B0%E5%A2%9E)
   * [数据库删除]()
-  * [数据库修改]()
+  * [数据库修改](https://github.com/huangzhif/python-summery/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E6%93%8D%E4%BD%9C#%E6%95%B0%E6%8D%AE%E5%BA%93%E4%BF%AE%E6%94%B9)
   * [数据库查询]()
 
 # 2018-11-17
