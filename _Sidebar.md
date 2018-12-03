@@ -1,4 +1,5 @@
 ### python总结
+* [centos安装py3](https://github.com/huangzhif/python-summery/wiki/centos7.2-%E5%AE%89%E8%A3%85python3)
 * [下划线定义](https://dbader.org/blog/meaning-of-underscores-in-python)
 * [判断NoneType](https://github.com/huangzhif/python-summery/wiki/%E5%88%A4%E6%96%ADNoneType)
 * [Rancher API 调用](https://github.com/huangzhif/python-summery/wiki/Rancher-API-%E8%B0%83%E7%94%A8)
