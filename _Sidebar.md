@@ -17,6 +17,7 @@
   * [数据库查询](https://github.com/huangzhif/python-summery/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E6%93%8D%E4%BD%9C#%E6%95%B0%E6%8D%AE%E5%BA%93%E6%9F%A5%E8%AF%A2)
 
 ### Ansible-Stuff
+* [Ansible操作](https://github.com/huangzhif/python-summery/wiki/Ansible_stuff)
 
 ### 2018-11-17
 * [下划线定义](https://github.com/huangzhif/python-summery/wiki/%E4%B8%8B%E5%88%92%E7%BA%BF%E5%AE%9A%E4%B9%891)
