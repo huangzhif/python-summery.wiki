@@ -16,6 +16,8 @@
   * [数据库修改](https://github.com/huangzhif/python-summery/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E6%93%8D%E4%BD%9C#%E6%95%B0%E6%8D%AE%E5%BA%93%E4%BF%AE%E6%94%B9)
   * [数据库查询](https://github.com/huangzhif/python-summery/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E6%93%8D%E4%BD%9C#%E6%95%B0%E6%8D%AE%E5%BA%93%E6%9F%A5%E8%AF%A2)
 
+### Ansible-Stuff
+
 ### 2018-11-17
 * [下划线定义](https://github.com/huangzhif/python-summery/wiki/%E4%B8%8B%E5%88%92%E7%BA%BF%E5%AE%9A%E4%B9%891)
 * [迭代器与生成器](https://github.com/huangzhif/python-summery/wiki/%E8%BF%AD%E4%BB%A3%E5%99%A8%E4%B8%8E%E7%94%9F%E6%88%90%E5%99%A8)
