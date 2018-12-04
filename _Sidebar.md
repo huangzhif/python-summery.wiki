@@ -18,7 +18,7 @@
 
 ### Ansible-Stuff
 * [Ansible操作](https://github.com/huangzhif/python-summery/wiki/Ansible_stuff)
-* [Ansible常用模块]()
+* [Ansible常用模块](https://github.com/huangzhif/python-summery/wiki/ansible%E6%A8%A1%E5%9D%97)
 
 ### 2018-11-17
 * [下划线定义](https://github.com/huangzhif/python-summery/wiki/%E4%B8%8B%E5%88%92%E7%BA%BF%E5%AE%9A%E4%B9%891)
