@@ -18,7 +18,7 @@
 
 ### Ansible-Stuff
 * [Ansible配置环境]()
-  *[Ansible安装](https://github.com/huangzhif/python-summery/wiki/ansible-%E5%AD%A6%E4%B9%A0#ansible-%E5%AE%89%E8%A3%85centos)
+  * [Ansible安装](https://github.com/huangzhif/python-summery/wiki/ansible-%E5%AD%A6%E4%B9%A0#ansible-%E5%AE%89%E8%A3%85centos)
 * [Ansible操作](https://github.com/huangzhif/python-summery/wiki/Ansible_stuff)
 * [Ansible常用模块](https://github.com/huangzhif/python-summery/wiki/ansible%E6%A8%A1%E5%9D%97)
 
