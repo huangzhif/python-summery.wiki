@@ -13,3 +13,18 @@ inventory = hosts
 remote_user = vagrant
 host_key_checking = False
 ```
+
+## ssh配置
+```
+# 生成秘钥
+ssh-keygen -t rsa  
+
+# 把公钥追加到目标服务器的 .ssh/authorized_keys
+ssh-copy-id -i ~/.ssh/id_rsa.pub root@127.0.0.1  
+
+# 如果不是默认端口22：
+ssh-copy-id -i ~/.ssh/id_rsa.pub "-p 2222 root@127.0.0.1" 
+ 
+# 测试连接
+ssh -p 2222 root@127.0.0.1 
+```
