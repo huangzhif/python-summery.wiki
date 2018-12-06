@@ -1,3 +1,7 @@
+### ansible-playbook 命令参数详解
+https://www.jianshu.com/p/dd11d42c02b8
+https://www.cnblogs.com/sanduzxcvbnm/p/7200265.html
+
 ### playbook 的基础组件
 
 name: 定义playbook或者task的名称
