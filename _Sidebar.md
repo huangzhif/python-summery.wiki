@@ -21,7 +21,7 @@
   * [Ansible安装与配置](https://github.com/huangzhif/python-summery/wiki/ansible-%E5%AD%A6%E4%B9%A0#ansible-%E5%AE%89%E8%A3%85centos)
   * [ssh配置](https://github.com/huangzhif/python-summery/wiki/ansible-%E5%AD%A6%E4%B9%A0#ssh%E9%85%8D%E7%BD%AE)
 * [playbook]()
-  * [playbook基础组件]()
+  * [playbook基础组件](https://github.com/huangzhif/python-summery/wiki/Ansible_stuff#playbook-%E7%9A%84%E5%9F%BA%E7%A1%80%E7%BB%84%E4%BB%B6)
   * [notify&handler](https://github.com/huangzhif/python-summery/wiki/Ansible_stuff)
 * [Ansible常用模块](https://github.com/huangzhif/python-summery/wiki/ansible%E6%A8%A1%E5%9D%97)
 
