@@ -60,3 +60,4 @@ mount模块：配置挂载点
 unarchive模块：解压文件模块
 
 https://www.cnblogs.com/chenxianpao/p/7360349.html
+http://www.yfshare.vip/2017/04/05/Ansible%E5%B8%B8%E7%94%A8%E6%A8%A1%E5%9D%97/
