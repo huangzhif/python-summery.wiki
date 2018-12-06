@@ -12,6 +12,16 @@ copy模块在ansible里的角色就是把ansible执行机器上的文件拷贝�
 
 ### 4、command模块
 command 模块用于运行系统命令。不支持管道符和变量等，如果要使用这些，可以使用shell模块。在使用ansible中的时候，默认的模块是-m command,从而模块的参数不需要填写，直接使用即可。
+```
+# -m 指定模块
+# -a 将需要执行的命令传入模块
+# -s 指定管理员执行
+ansible localhost -m command -a uptime
+
+# 如果命令包含空格，需要用引号将命令括起来
+ansible local -a "tail /var/log/dmesg"
+
+```
 
 ### 5、raw模块
 raw模块的功能与shell和command类似。但raw模块运行时不需要在远程主机上配置python环境。
