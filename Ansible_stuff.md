@@ -98,5 +98,5 @@ http://www.zsythink.net/archives/2624
 2、action是Changed，才会执行handler
 3、按Handler的定义顺序执行
 
-
-http://blog.51cto.com/ityunwei2017/2162881
+### Ansible 学习
+http://blog.51cto.com/ityunwei2017/category11.html
