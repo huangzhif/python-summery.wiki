@@ -86,6 +86,8 @@ ansible-playbook --start-at-task "任务名称" test.yml
       shell: echo "www.lala.com" >> /tmp/handlers.txt
 ```
 
+
+### notify&handler
 http://www.zsythink.net/archives/2624
 
 1、一个handler最多只执行一次
