@@ -15,8 +15,10 @@
   * [数据库新增](https://github.com/huangzhif/python-summery/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E6%93%8D%E4%BD%9C#%E6%95%B0%E6%8D%AE%E5%BA%93%E6%96%B0%E5%A2%9E)
   * [数据库修改](https://github.com/huangzhif/python-summery/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E6%93%8D%E4%BD%9C#%E6%95%B0%E6%8D%AE%E5%BA%93%E4%BF%AE%E6%94%B9)
   * [数据库查询](https://github.com/huangzhif/python-summery/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E6%93%8D%E4%BD%9C#%E6%95%B0%E6%8D%AE%E5%BA%93%E6%9F%A5%E8%AF%A2)
-* [子表主表保存数据]()
-
+* [子表主表保存数据](https://github.com/huangzhif/python-summery/wiki/%E5%AD%90%E8%A1%A8%E4%B8%BB%E8%A1%A8%E4%BF%9D%E5%AD%98%E6%95%B0%E6%8D%AE)
+  * [get_or_create]()
+  * [update_or_create]()
+ 
 ### Ansible-Stuff
 * [Ansible配置环境](https://github.com/huangzhif/python-summery/wiki/ansible-%E5%AD%A6%E4%B9%A0)
   * [Ansible安装与配置](https://github.com/huangzhif/python-summery/wiki/ansible-%E5%AD%A6%E4%B9%A0#ansible-%E5%AE%89%E8%A3%85centos)
