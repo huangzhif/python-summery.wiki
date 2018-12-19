@@ -265,4 +265,9 @@ sftp.get(remotepath,localpath)
 
 # 最后参考文档链接：
 https://www.cnblogs.com/ccorz/p/5727704.html
+
 https://www.cnblogs.com/hwlong/p/9126281.html#_label0
+
+http://www.ywnds.com/?p=11494
+
+http://www.cnblogs.com/52op/articles/9327733.html
