@@ -31,6 +31,9 @@
 ### paramiko-stuff
 * [paramiko](https://github.com/huangzhif/python-summery/wiki/paramiko-stuff)
 
+### tornado启动django
+* [代码](https://github.com/huangzhif/python-summery/wiki/tornado%E5%90%AF%E5%8A%A8django)
+
 ### 2018-11-17
 * [下划线定义](https://github.com/huangzhif/python-summery/wiki/%E4%B8%8B%E5%88%92%E7%BA%BF%E5%AE%9A%E4%B9%891)
 * [迭代器与生成器](https://github.com/huangzhif/python-summery/wiki/%E8%BF%AD%E4%BB%A3%E5%99%A8%E4%B8%8E%E7%94%9F%E6%88%90%E5%99%A8)
