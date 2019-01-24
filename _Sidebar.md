@@ -31,6 +31,9 @@
 ### paramiko-stuff
 * [paramiko](https://github.com/huangzhif/python-summery/wiki/paramiko-stuff)
 
+### 多进程问题
+* [多进程/队列](https://github.com/huangzhif/python-summery/wiki/%E5%A4%9A%E8%BF%9B%E7%A8%8B%E9%97%AE%E9%A2%98)
+
 ### tornado启动django
 * [代码](https://github.com/huangzhif/python-summery/wiki/tornado%E5%90%AF%E5%8A%A8django)
 
