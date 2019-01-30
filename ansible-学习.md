@@ -38,6 +38,8 @@ chmod 700 /root/.ssh/
 chmod 600 /root/.ssh/authorized_keys
 
 ```
+免密钥登录xshell
+https://blog.csdn.net/m0_37886429/article/details/78422914
 
 ### 小结：
 serverA 需要有私钥，被登录的机器需要有A的公钥。公钥私钥对在私钥宿主机产生
