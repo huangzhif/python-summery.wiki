@@ -18,7 +18,10 @@
 * [子表主表保存数据](https://github.com/huangzhif/python-summery/wiki/%E5%AD%90%E8%A1%A8%E4%B8%BB%E8%A1%A8%E4%BF%9D%E5%AD%98%E6%95%B0%E6%8D%AE)
   * [get_or_create](https://github.com/huangzhif/python-summery/wiki/%E5%AD%90%E8%A1%A8%E4%B8%BB%E8%A1%A8%E4%BF%9D%E5%AD%98%E6%95%B0%E6%8D%AE#get_or_createdefaultsnone-kwargs)
   * [update_or_create](https://github.com/huangzhif/python-summery/wiki/%E5%AD%90%E8%A1%A8%E4%B8%BB%E8%A1%A8%E4%BF%9D%E5%AD%98%E6%95%B0%E6%8D%AE#update_or_createdefaultsnone-kwargs)
- 
+
+### 阻塞、同步
+* []()
+
 ### Ansible-Stuff
 * [Ansible配置环境](https://github.com/huangzhif/python-summery/wiki/ansible-%E5%AD%A6%E4%B9%A0)
   * [Ansible安装与配置](https://github.com/huangzhif/python-summery/wiki/ansible-%E5%AD%A6%E4%B9%A0#ansible-%E5%AE%89%E8%A3%85centos)
