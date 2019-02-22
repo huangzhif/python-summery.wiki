@@ -24,7 +24,7 @@
 
 ### 异步任务队列
 * [安装RabbitMQ](https://github.com/huangzhif/python-summery/wiki/%E5%BC%82%E6%AD%A5%E4%BB%BB%E5%8A%A1%E9%98%9F%E5%88%97#centos7-%E5%AE%89%E8%A3%85rabbitmq)
-* [安装celery](https://github.com/huangzhif/python-summery/wiki/%E5%BC%82%E6%AD%A5%E4%BB%BB%E5%8A%A1%E9%98%9F%E5%88%97#centos7-%E5%AE%89%E8%A3%85rabbitmq)
+* [安装celery](https://github.com/huangzhif/python-summery/wiki/%E5%BC%82%E6%AD%A5%E4%BB%BB%E5%8A%A1%E9%98%9F%E5%88%97#%E5%AE%89%E8%A3%85celery)
 
 ### Ansible-Stuff
 * [Ansible配置环境](https://github.com/huangzhif/python-summery/wiki/ansible-%E5%AD%A6%E4%B9%A0)
