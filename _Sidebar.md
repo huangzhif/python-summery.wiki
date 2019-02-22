@@ -22,6 +22,9 @@
 ### 阻塞、同步
 * [阻塞、同步](https://github.com/huangzhif/python-summery/wiki/%E9%98%BB%E5%A1%9E%E3%80%81%E5%90%8C%E6%AD%A5#%E8%BF%9B%E7%A8%8B%E7%9A%84%E9%98%BB%E5%A1%9E)
 
+### 异步任务队列
+* [安装RabbitMQ]()
+
 ### Ansible-Stuff
 * [Ansible配置环境](https://github.com/huangzhif/python-summery/wiki/ansible-%E5%AD%A6%E4%B9%A0)
   * [Ansible安装与配置](https://github.com/huangzhif/python-summery/wiki/ansible-%E5%AD%A6%E4%B9%A0#ansible-%E5%AE%89%E8%A3%85centos)
