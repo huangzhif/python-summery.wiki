@@ -8,6 +8,7 @@
 * [发送多次ajax请求(可解决实时显示前端问题)](https://github.com/huangzhif/python-summery/wiki/%E5%8F%91%E9%80%81%E5%A4%9A%E6%AC%A1ajax-%E8%AF%B7%E6%B1%82)
 * [Rundeck 部署与使用](https://github.com/huangzhif/python-summery/wiki/Rundeck-%E9%83%A8%E7%BD%B2%E4%B8%8E%E4%BD%BF%E7%94%A8)
 * [多进程执行数据库](https://github.com/huangzhif/python-summery/wiki/%E5%A4%9A%E8%BF%9B%E7%A8%8B%E6%93%8D%E4%BD%9C%E5%A4%9A%E4%B8%AA%E6%95%B0%E6%8D%AE%E5%BA%93%EF%BC%8C%E6%89%A7%E8%A1%8C%E5%A4%9A%E6%9D%A1%E8%AF%AD%E5%8F%A5%EF%BC%8C%E5%B9%B6%E4%BF%9D%E5%AD%98%E6%97%A5%E5%BF%97)
+* [附件下载](https://github.com/huangzhif/python-summery/wiki/file-download)
 
 ### Django-Stuff
 * [request](https://github.com/huangzhif/python-summery/wiki/request)
