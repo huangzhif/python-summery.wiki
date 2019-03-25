@@ -88,7 +88,37 @@ ssh._transport = transport
 
 stdin,stdout,stderr = ssh.exec_command('df')
 transport.close()
+```
+或者
+```
+import paramiko
+trans = paramiko.Transport((ip,port))
+# 创建一个新的客户端，是创建一个新transport后的第一步
+trans.start_client()
 
+# 协商成功后，需要进行身份验证
+pkey = paramiko.RSAKey.from_private_key_file(key_path)
+trans.auth_publickey(username,key=pkey)
+
+# 向服务器请求通道
+channel = trans.open_session()
+
+# 从服务器请求伪终端，通常在创建客户端通道后立即使用，要求服务器为使用invoke_shell调用的
+# shell提供一些基本的终端语义，如果使用exec_command执行单个命令，则不必调用此方法
+channel.get_pty()
+
+# 在此频道上请求交互式shell会话，如果服务器允许，则通常将直接连接到shell的stdin,stdout,stderr,
+channel.invoke_shell()
+
+# 发送数据到频道，返回字节数
+channel.send(command + '\n')
+
+# 从频道接受数据，返回值是表示接受数据的字符串，一次接收的最大数据有nbytes指定，
+# 如果返回长度为零的字符串，则通道流已关闭
+result = channel.recv(nbytes)
+
+channel.close()
+trans.close()
 ```
 
 ## 3.3、SSHClient 封装transport
