@@ -22,7 +22,7 @@
   * [update_or_create](https://github.com/huangzhif/python-summery/wiki/%E5%AD%90%E8%A1%A8%E4%B8%BB%E8%A1%A8%E4%BF%9D%E5%AD%98%E6%95%B0%E6%8D%AE#update_or_createdefaultsnone-kwargs)
 
 ### Tornado-websocket
-* []
+* [websocket](https://github.com/huangzhif/python-summery/wiki/tornado-websocket)
 
 ### 阻塞、同步
 * [阻塞、同步](https://github.com/huangzhif/python-summery/wiki/%E9%98%BB%E5%A1%9E%E3%80%81%E5%90%8C%E6%AD%A5#%E8%BF%9B%E7%A8%8B%E7%9A%84%E9%98%BB%E5%A1%9E)
