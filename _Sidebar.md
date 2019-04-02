@@ -11,6 +11,17 @@
 * [附件下载](https://github.com/huangzhif/python-summery/wiki/file-download)
 * [集合](https://github.com/huangzhif/python-summery/wiki/%E9%9B%86%E5%90%88set)
 
+### 云服务
+* [阿里云]()
+  * [服务器]()
+  * [数据库]()
+* [华为云]()
+  * [服务器]()
+  * [数据库]()
+* [亚马逊]()
+  * [服务器]()
+  * [数据库]()
+
 ### Django-Stuff
 * [request](https://github.com/huangzhif/python-summery/wiki/request)
 * [数据库操作](https://github.com/huangzhif/python-summery/wiki/%E6%95%B0%E6%8D%AE%E5%BA%93%E6%93%8D%E4%BD%9C)
