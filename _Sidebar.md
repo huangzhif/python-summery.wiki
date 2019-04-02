@@ -19,7 +19,7 @@
   * [服务器](https://github.com/huangzhif/python-summery/wiki/huaweiyun#%E6%9C%8D%E5%8A%A1%E5%99%A8)
   * [数据库]()
 * [亚马逊]()
-  * [服务器]()
+  * [服务器](https://github.com/huangzhif/python-summery/wiki/aws#%E6%9C%8D%E5%8A%A1%E5%99%A8)
   * [数据库]()
 
 ### Django-Stuff
