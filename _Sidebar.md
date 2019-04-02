@@ -13,7 +13,7 @@
 
 ### 云服务
 * [阿里云]()
-  * [服务器]()
+  * [服务器](https://github.com/huangzhif/python-summery/wiki/aliyun#%E6%9C%8D%E5%8A%A1%E5%99%A8)
   * [数据库]()
 * [华为云]()
   * [服务器](https://github.com/huangzhif/python-summery/wiki/huaweiyun#%E6%9C%8D%E5%8A%A1%E5%99%A8)
