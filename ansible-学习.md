@@ -34,8 +34,9 @@ ssh -p 2222 root@127.0.0.1
 # 主从机都执行以下代码：
 1) .ssh目录的权限必须是700 
 2) .ssh/authorized_keys文件权限必须是600
-chmod 700 /root/.ssh/
-chmod 600 /root/.ssh/authorized_keys
+[root@node1 ~]# chmod 755 /root
+[root@node1 ~]# chmod 700 .ssh
+[root@node1 ~]# chmod 600 .ssh/authorized_keys
 
 ```
 免密钥登录xshell
